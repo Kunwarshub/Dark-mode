@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Per-Site Dark Mode Toggle",
+  "version": "1.2",
+  "description": "Toggle force-dark mode per site.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
